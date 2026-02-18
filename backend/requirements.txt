@@ -1,0 +1,9 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+pigpio==1.78
+spidev==3.6
+RPi.GPIO==0.7.0
+pigpio-dht==0.6.0
+requests==2.31.0
+python-dotenv==1.0.0
+gunicorn==21.2.0
